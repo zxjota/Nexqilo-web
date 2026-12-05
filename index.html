@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Theraix</title>
+    <style>
+        :root {
+            --bg-page: #f7f8fa;
+            --bg-card: #ffffff;
+            --bg-highlight: #f0f4ff;
+            --primary: #3b82f6;
+            --primary-dark: #2563eb;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --text-light: #94a3b8;
+            --border: #e2e8f0;
+            --radius: 12px;
+            --shadow: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);
+            --shadow-hover: 0 4px 12px rgba(59,130,246,0.08), 0 2px 4px rgba(0,0,0,0.04);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.75;
+            font-size: 15px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+            padding: 3.5rem 2rem 3rem;
+            text-align: center;
+            color: #fff;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.25rem;
+        }
+
+        .page-title {
+            font-size: 1rem;
+            font-weight: 400;
+            opacity: 0.9;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .effective-date {
+            margin-top: 0.75rem;
+            font-size: 0.8rem;
+            opacity: 0.75;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 4rem;
+        }
+
+        .intro-card {
+            background: var(--bg-highlight);
+            border: 1px solid #dbeafe;
+            border-radius: var(--radius);
+            padding: 1.5rem 1.75rem;
+            margin-bottom: 2rem;
+            color: var(--text-main);
+            font-size: 0.95rem;
+        }
+
+        .intro-card strong {
+            color: var(--primary-dark);
+        }
+
+        .section {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.75rem 2rem;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow);
+            transition: box-shadow 0.2s ease, transform 0.2s ease;
+        }
+
+        .section:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-1px);
+        }
+
+        .section h2 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-bottom: 0.75rem;
+        }
+
+        .section p {
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section ul {
+            padding-left: 1.25rem;
+            margin-top: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section li {
+            color: var(--text-muted);
+            margin-bottom: 0.35rem;
+        }
+
+        .section a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-block {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.75rem 2rem;
+            box-shadow: var(--shadow);
+            margin-top: 1.5rem;
+        }
+
+        .contact-block p {
+            color: var(--text-muted);
+            margin-bottom: 0.4rem;
+        }
+
+        .contact-block strong {
+            color: var(--text-main);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            color: var(--text-light);
+            font-size: 0.8rem;
+            border-top: 1px solid var(--border);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header { padding: 2.5rem 1.5rem 2rem; }
+            .logo { font-size: 1.6rem; }
+            .container { padding: 1.5rem 1rem 3rem; }
+            .section { padding: 1.25rem 1.25rem; }
+            .intro-card { padding: 1.25rem; }
+            .contact-block { padding: 1.25rem; }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--bg-page); }
+        ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--text-light); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Theraix</div>
+        <div class="page-title">Privacy Policy</div>
+        <div class="effective-date">Effective Date: December 5, 2026</div>
+    </header>
+
+    <div class="container">
+
+        <div class="intro-card">
+            At <strong>Theraix</strong>, we are committed to protecting your privacy. This Privacy Policy describes how we collect, use, and safeguard your information when you use our application. By using Theraix, you agree to the practices outlined below.
+        </div>
+
+        <div class="section">
+            <h2>Information We Collect</h2>
+            <p>We may collect the following types of information:</p>
+            <ul>
+                <li><strong>Personal Information:</strong> Name, email address, and profile details you provide when creating an account.</li>
+                <li><strong>Usage Data:</strong> How you interact with the app, including features used, session length, and in-app actions.</li>
+                <li><strong>Device Information:</strong> Device model, operating system version, unique identifiers, and network details.</li>
+                <li><strong>User-Generated Content:</strong> Any data, notes, or inputs you voluntarily create within the app.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>How We Use Your Information</h2>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li>Provide, operate, and maintain the core functionality of Theraix</li>
+                <li>Personalize your experience and remember your preferences</li>
+                <li>Send important service-related notifications and updates</li>
+                <li>Analyze usage patterns to improve performance and reliability</li>
+                <li>Detect, prevent, and address technical issues or security threats</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Third-Party Services</h2>
+            <p>We may engage trusted third-party service providers to assist with:</p>
+            <ul>
+                <li>Cloud hosting and data storage</li>
+                <li>Analytics and crash reporting</li>
+                <li>Authentication and account management</li>
+            </ul>
+            <p>These providers are contractually obligated to protect your data and use it only for the purposes we specify.</p>
+        </div>
+
+        <div class="section">
+            <h2>Data Security</h2>
+            <p>We implement appropriate technical and organizational safeguards — including encryption in transit and at rest — to protect your information against unauthorized access, loss, or misuse. While we strive to use commercially acceptable means to protect your data, no system can be guaranteed 100% secure.</p>
+        </div>
+
+        <div class="section">
+            <h2>Data Retention</h2>
+            <p>We retain your information only for as long as necessary to fulfill the purposes outlined in this policy, comply with legal obligations, resolve disputes, and enforce our agreements. You may request deletion of your account and data at any time.</p>
+        </div>
+
+        <div class="section">
+            <h2>Your Rights</h2>
+            <p>Depending on your location, you may have the right to:</p>
+            <ul>
+                <li>Access, update, or delete your personal information</li>
+                <li>Request a copy of your data in a portable format</li>
+                <li>Object to or restrict certain types of data processing</li>
+                <li>Withdraw consent where processing is based on consent</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Children's Privacy</h2>
+            <p>Theraix is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If we learn that we have inadvertently collected such information, we will promptly delete it.</p>
+        </div>
+
+        <div class="section">
+            <h2>Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically. When we do, we will revise the "Effective Date" at the top of this page and, where appropriate, notify you through the app. We encourage you to review this policy regularly.</p>
+        </div>
+
+        <div class="contact-block">
+            <h2 style="font-size: 1.05rem; font-weight: 600; color: var(--primary-dark); margin-bottom: 0.75rem;">Contact Us</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please reach out to us:</p>
+            <p style="margin-top: 0.75rem;"><strong>Email:</strong> <a href="mailto:kyjuhaproh@gmail.com">kyjuhaproh@gmail.com</a></p>
+            <p><strong>App:</strong> Theraix</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Theraix. All rights reserved.</p>
+        <p style="margin-top: 0.25rem;">Last updated: December 5, 2026</p>
+    </footer>
+
+</body>
+</html>
